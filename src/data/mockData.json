@@ -1,0 +1,713 @@
+{
+  "interests": [
+    { "id": "surf", "emoji": "🏄", "label": { "en": "Surf & Beach", "es": "Surf y Playa" } },
+    { "id": "sports", "emoji": "⚽", "label": { "en": "Sports", "es": "Deportes" } },
+    { "id": "language", "emoji": "🗣️", "label": { "en": "Languages", "es": "Idiomas" } },
+    { "id": "nightlife", "emoji": "🎉", "label": { "en": "ESN Socials", "es": "Planes ESN" } },
+    { "id": "tapas", "emoji": "🍤", "label": { "en": "Tapas & Food", "es": "Tapas y Gastro" } },
+    { "id": "culture", "emoji": "🎨", "label": { "en": "Art & Music", "es": "Arte y Música" } },
+    { "id": "hiking", "emoji": "⛰️", "label": { "en": "Hiking", "es": "Senderismo" } },
+    { "id": "study", "emoji": "☕", "label": { "en": "Study Cafés", "es": "Cafés Estudio" } }
+  ],
+  "personas": {
+    "anna": {
+      "id": "persona-anna",
+      "archetype": "anna",
+      "name": "Anna",
+      "age": 22,
+      "role": "erasmus",
+      "university": "UNEAT",
+      "origin": "Munich, Germany",
+      "flag": "🇩🇪",
+      "avatar": "/avatars/anna.png",
+      "accentColor": "#0038A8",
+      "interests": ["sports", "nightlife", "surf"],
+      "languages": ["DE Native", "EN C1", "ES A1"]
+    },
+    "marco": {
+      "id": "persona-marco",
+      "archetype": "marco",
+      "name": "Marco",
+      "age": 21,
+      "role": "local",
+      "university": "UC",
+      "origin": "Santander, Spain",
+      "flag": "🇪🇸",
+      "avatar": "/avatars/marco.png",
+      "accentColor": "#002366",
+      "interests": ["sports", "nightlife", "language"],
+      "languages": ["ES Native", "EN B2"]
+    }
+  },
+  "students": [
+    {
+      "id": "marco",
+      "name": "Marco",
+      "age": 21,
+      "role": "local",
+      "university": "UC",
+      "major": { "en": "Business & Economics", "es": "ADE y Economía" },
+      "origin": "Santander, ES",
+      "flag": "🇪🇸",
+      "avatar": "/avatars/marco.png",
+      "initials": "MA",
+      "badgeColor": "#002366",
+      "languages": ["ES Native", "EN B2"],
+      "learning": "English",
+      "interests": ["sports", "nightlife", "language", "tapas"],
+      "bio": {
+        "en": "Local UC student born in Santander. Happy to show you the best pintxos in Cañadío and practice English!",
+        "es": "Estudiante local de la UC. Encantado de enseñarte los mejores pintxos de Cañadío y practicar inglés."
+      },
+      "statusTag": { "en": "Language Buddy", "es": "Compañero de Idioma" },
+      "firstReply": {
+        "original": "¡Genial! Si te apetece podemos ir al tandem de ESN en Cañadío el jueves o jugar voley en El Sardinero.",
+        "langCode": "ES",
+        "en": "Awesome! If you're up for it we can go to the ESN tandem in Cañadío on Thursday or play volleyball at El Sardinero.",
+        "es": "¡Genial! Si te apetece podemos ir al tandem de ESN en Cañadío el jueves o jugar voley en El Sardinero."
+      }
+    },
+    {
+      "id": "anna",
+      "name": "Anna",
+      "age": 22,
+      "role": "erasmus",
+      "university": "UNEAT",
+      "major": { "en": "Industrial Engineering", "es": "Ingeniería Industrial" },
+      "origin": "Munich, DE",
+      "flag": "🇩🇪",
+      "avatar": "/avatars/anna.png",
+      "initials": "AN",
+      "badgeColor": "#0038A8",
+      "languages": ["DE Native", "EN C1"],
+      "learning": "Spanish",
+      "interests": ["sports", "nightlife", "surf", "language"],
+      "bio": {
+        "en": "Just arrived in Santander for my Erasmus semester! Looking for surf beginners, sports clubs, and ESN friends.",
+        "es": "¡Recién llegada a Santander para mi Erasmus! Busco gente para empezar surf, deporte y planes con ESN."
+      },
+      "statusTag": { "en": "New in SDR", "es": "Recién llegada" },
+      "firstReply": {
+        "original": "Hey! Das klingt super — ich bin erst seit einer Woche in Santander und würde voll gerne mitkommen!",
+        "langCode": "DE",
+        "en": "Hey! That sounds great — I've only been in Santander for a week and would totally love to join!",
+        "es": "¡Hola! Suena genial — llevo solo una semana en Santander y me encantaría apuntarme."
+      }
+    },
+    {
+      "id": "chiara",
+      "name": "Chiara",
+      "age": 23,
+      "role": "erasmus",
+      "university": "UC",
+      "major": { "en": "Architecture & Design", "es": "Arquitectura y Diseño" },
+      "origin": "Bologna, IT",
+      "flag": "🇮🇹",
+      "avatar": "",
+      "initials": "CH",
+      "badgeColor": "#1656D6",
+      "languages": ["IT Native", "EN B2", "ES A2"],
+      "learning": "Spanish",
+      "interests": ["culture", "tapas", "study", "language"],
+      "bio": {
+        "en": "Obsessed with Centro Botín and sketching by the bay. Looking for café study partners and sunset walks.",
+        "es": "Enamorada del Centro Botín y de dibujar junto a la bahía. Busco compis de café de estudio y paseos."
+      },
+      "statusTag": { "en": "Erasmus UC", "es": "Erasmus UC" },
+      "firstReply": {
+        "original": "Ciao! Che bello trovarti qui su ErasMate. Andiamo a prendere un caffè a Puertochico dopo lezione?",
+        "langCode": "IT",
+        "en": "Hey! So nice finding you on ErasMate. Shall we grab a coffee in Puertochico after class?",
+        "es": "¡Hola! Qué bien encontrarte por ErasMate. ¿Vamos a tomar un café a Puertochico después de clase?"
+      }
+    },
+    {
+      "id": "lukas",
+      "name": "Lukas",
+      "age": 22,
+      "role": "erasmus",
+      "university": "UNEAT",
+      "major": { "en": "Computer Science", "es": "Ingeniería Informática" },
+      "origin": "Berlin, DE",
+      "flag": "🇩🇪",
+      "avatar": "",
+      "initials": "LU",
+      "badgeColor": "#0B4F9E",
+      "languages": ["DE Native", "EN C1", "ES A1"],
+      "learning": "Spanish",
+      "interests": ["surf", "hiking", "sports", "study"],
+      "bio": {
+        "en": "Trying to catch my first wave at El Sardinero and survive Spanish bureaucracy. Weekend Picos de Europa hikes!",
+        "es": "Intentando pillar mi primera ola en El Sardinero y sobrevivir a los trámites. ¡Rutas por Picos de Europa!"
+      },
+      "statusTag": { "en": "Surf & Hiking", "es": "Surf y Monte" },
+      "firstReply": {
+        "original": "Perfekt! Hast du schon die TUS-Buskarte geholt? Danach können wir direkt zum Sardinero fahren.",
+        "langCode": "DE",
+        "en": "Perfect! Did you get your TUS bus card yet? Right after we can head straight to El Sardinero.",
+        "es": "¡Perfecto! ¿Has sacado ya la tarjeta del bus TUS? Luego podemos bajar directo al Sardinero."
+      }
+    },
+    {
+      "id": "camille",
+      "name": "Camille",
+      "age": 21,
+      "role": "erasmus",
+      "university": "UNEAT",
+      "major": { "en": "Communication & Media", "es": "Comunicación Audiovisual" },
+      "origin": "Lyon, FR",
+      "flag": "🇫🇷",
+      "avatar": "",
+      "initials": "CA",
+      "badgeColor": "#2865B8",
+      "languages": ["FR Native", "EN C1", "ES B1"],
+      "learning": "Spanish",
+      "interests": ["culture", "nightlife", "tapas", "surf"],
+      "bio": {
+        "en": "Analog photography, rabas by the port, and every single ESN party. Let's explore Cantabria together!",
+        "es": "Fotografía analógica, rabas por el puerto y todas las fiestas ESN. ¡Exploremos Cantabria juntos!"
+      },
+      "statusTag": { "en": "ESN Regular", "es": "Fija en ESN" },
+      "firstReply": {
+        "original": "Salut ! Trop contente qu'on ait matché. Tu viens à la Launch Party à UNEAT cette semaine ?",
+        "langCode": "FR",
+        "en": "Hi! So happy we matched. Are you coming to the Launch Party at UNEAT this week?",
+        "es": "¡Hola! Qué alegría el match. ¿Te vienes a la Launch Party de UNEAT esta semana?"
+      }
+    },
+    {
+      "id": "sofia",
+      "name": "Sofía",
+      "age": 22,
+      "role": "local",
+      "university": "UNEAT",
+      "major": { "en": "Translation & Languages", "es": "Traducción e Interpretación" },
+      "origin": "Santander, ES",
+      "flag": "🇪🇸",
+      "avatar": "",
+      "initials": "SO",
+      "badgeColor": "#0038A8",
+      "languages": ["ES Native", "EN C1", "FR B2"],
+      "learning": "German",
+      "interests": ["language", "culture", "study", "hiking"],
+      "bio": {
+        "en": "UNEAT mentor who loves helping new Erasmus students with housing tips, buses, and discovering secret beaches.",
+        "es": "Mentora en UNEAT. Me encanta ayudar a los nuevos Erasmus con pisos, buses y calas escondidas."
+      },
+      "statusTag": { "en": "UNEAT Mentor", "es": "Mentora UNEAT" },
+      "firstReply": {
+        "original": "¡Hola! Si necesitas una mano con la secretaría de UNEAT o el mapa de buses TUS escríbeme sin problema.",
+        "langCode": "ES",
+        "en": "Hi! If you need a hand with the UNEAT student office or TUS bus routes, message me anytime.",
+        "es": "¡Hola! Si necesitas una mano con la secretaría de UNEAT o el mapa de buses TUS escríbeme sin problema."
+      }
+    }
+  ],
+  "initialChats": [
+    {
+      "id": "chat-marco",
+      "studentId": "marco",
+      "name": "Marco",
+      "flag": "🇪🇸",
+      "university": "UC",
+      "role": "local",
+      "avatar": "/avatars/marco.png",
+      "initials": "MA",
+      "badgeColor": "#002366",
+      "unread": 2,
+      "messages": [
+        {
+          "id": "m1",
+          "sender": "them",
+          "timestamp": "18:12",
+          "original": "¡Hola! Vi que acabas de llegar a Santander y te gustan los deportes. ¿Vas al intercambio de ESN en Cañadío?",
+          "langCode": "ES",
+          "translations": {
+            "en": "Hey! I saw you just arrived in Santander and like sports. Are you going to the ESN exchange in Cañadío?",
+            "es": "¡Hola! Vi que acabas de llegar a Santander y te gustan los deportes. ¿Vas al intercambio de ESN en Cañadío?"
+          }
+        },
+        {
+          "id": "m2",
+          "sender": "me",
+          "timestamp": "18:14",
+          "original": "Yes!! I don't know anyone yet so I'd love to join. Which TUS bus goes there from campus?",
+          "langCode": "EN",
+          "translations": {
+            "en": "Yes!! I don't know anyone yet so I'd love to join. Which TUS bus goes there from campus?",
+            "es": "¡¡Sí!! Todavía no conozco a nadie así que me encantaría ir. ¿Qué bus TUS llega desde el campus?"
+          }
+        },
+        {
+          "id": "m3",
+          "sender": "them",
+          "timestamp": "18:15",
+          "original": "Coge la línea 1 o la 2 hasta Puertochico, está a 3 minutos andando. ¡Te guardo sitio con el grupo!",
+          "langCode": "ES",
+          "translations": {
+            "en": "Take line 1 or line 2 to Puertochico, it's a 3-minute walk. I'll save you a spot with the group!",
+            "es": "Coge la línea 1 o la 2 hasta Puertochico, está a 3 minutos andando. ¡Te guardo sitio con el grupo!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "chat-chiara",
+      "studentId": "chiara",
+      "name": "Chiara",
+      "flag": "🇮🇹",
+      "university": "UC",
+      "role": "erasmus",
+      "avatar": "",
+      "initials": "CH",
+      "badgeColor": "#1656D6",
+      "unread": 1,
+      "messages": [
+        {
+          "id": "c1",
+          "sender": "them",
+          "timestamp": "16:40",
+          "original": "Ciao! Ho visto che con la tessera studenti abbiamo lo sconto al Centro Botín oggi pomeriggio.",
+          "langCode": "IT",
+          "translations": {
+            "en": "Hi! I saw that with our student card we get a discount at Centro Botín this afternoon.",
+            "es": "¡Hola! He visto que con el carné de estudiante tenemos descuento en el Centro Botín esta tarde."
+          }
+        },
+        {
+          "id": "c2",
+          "sender": "me",
+          "timestamp": "16:43",
+          "original": "No way! Let's redeem the partner discount in Explore and go at 18:30.",
+          "langCode": "EN",
+          "translations": {
+            "en": "No way! Let's redeem the partner discount in Explore and go at 18:30.",
+            "es": "¡En serio! Canjeemos el descuento partner en Explorar y vamos a las 18:30."
+          }
+        }
+      ]
+    },
+    {
+      "id": "chat-lukas",
+      "studentId": "lukas",
+      "name": "Lukas",
+      "flag": "🇩🇪",
+      "university": "UNEAT",
+      "role": "erasmus",
+      "avatar": "",
+      "initials": "LU",
+      "badgeColor": "#0B4F9E",
+      "unread": 0,
+      "messages": [
+        {
+          "id": "l1",
+          "sender": "them",
+          "timestamp": "Yesterday",
+          "original": "Kannst du mir helfen? Ich brauche einen Termin für das Empadronamiento im Rathaus Santander.",
+          "langCode": "DE",
+          "translations": {
+            "en": "Can you help me? I need an appointment for the Empadronamiento (city registration) at Santander City Hall.",
+            "es": "¿Me puedes ayudar? Necesito pedir cita para el Empadronamiento en el Ayuntamiento de Santander."
+          }
+        },
+        {
+          "id": "l2",
+          "sender": "me",
+          "timestamp": "Yesterday",
+          "original": "Open Admin Mode right here in chat — it has the exact Spanish phrase to show at the desk!",
+          "langCode": "EN",
+          "translations": {
+            "en": "Open Admin Mode right here in chat — it has the exact Spanish phrase to show at the desk!",
+            "es": "Abre el Modo Trámites aquí mismo en el chat — ¡tiene la frase exacta en español para ventanilla!"
+          }
+        }
+      ]
+    }
+  ],
+  "adminPhrases": [
+    {
+      "id": "emp",
+      "category": "cityhall",
+      "term": "Empadronamiento",
+      "explanation": {
+        "en": "Official local address registration at Ayuntamiento de Santander (required for TIE/healthcare).",
+        "es": "Registro oficial de domicilio en el Ayuntamiento de Santander (necesario para TIE y médico)."
+      },
+      "spanishPhrase": "Hola, soy estudiante Erasmus y necesito solicitar cita para el certificado de empadronamiento. Traigo mi contrato de alquiler y pasaporte.",
+      "englishMeaning": "Hello, I'm an Erasmus student and I need an appointment for the residency certificate. I brought my rental contract and passport.",
+      "tip": {
+        "en": "Bring signed lease + passport copy to Plaza del Ayuntamiento.",
+        "es": "Lleva contrato firmado + copia del pasaporte a Plaza del Ayuntamiento."
+      }
+    },
+    {
+      "id": "tus",
+      "category": "transport",
+      "term": "Tarjeta TUS Joven / Estudiante",
+      "explanation": {
+        "en": "Reloadable Santander urban bus card with heavily reduced fares (~€0.33–€0.66/ride).",
+        "es": "Tarjeta recargable de autobús urbano TUS con tarifa reducida para estudiantes."
+      },
+      "spanishPhrase": "Buenos días, quiero sacar la tarjeta de autobús TUS para estudiantes universitarios y recargar 10 euros.",
+      "englishMeaning": "Good morning, I'd like to get the TUS university student bus card and top it up with 10 euros.",
+      "tip": {
+        "en": "Get it at Estación de Autobuses or kiosks near Jardines de Pereda.",
+        "es": "Se tramita en la Estación de Autobuses o quioscos autorizados."
+      }
+    },
+    {
+      "id": "secretaria",
+      "category": "university",
+      "term": "Secretaría & Learning Agreement",
+      "explanation": {
+        "en": "Academic office at UNEAT / UC for subject enrollment and Erasmus Arrival Certificate.",
+        "es": "Oficina académica en UNEAT / UC para matrícula y Certificado de Llegada Erasmus."
+      },
+      "spanishPhrase": "Hola, vengo a que me firmen el Certificado de Llegada Erasmus y a confirmar mis asignaturas del Learning Agreement.",
+      "englishMeaning": "Hello, I'm here to get my Erasmus Certificate of Arrival signed and confirm my Learning Agreement courses.",
+      "tip": {
+        "en": "Ask at UNEAT International Relations Office (ORI) in week 1.",
+        "es": "Pide cita en la Oficina de Relaciones Internacionales (ORI) la 1ª semana."
+      }
+    },
+    {
+      "id": "renfe",
+      "category": "transport",
+      "term": "Abono Cercanías (RENFE / FEVE)",
+      "explanation": {
+        "en": "Commuter rail pass connecting Santander to Bezana, Torrelavega, and Cantabria beaches.",
+        "es": "Abono de tren cercanías que conecta Santander con Bezana, Torrelavega y la costa."
+      },
+      "spanishPhrase": "¿Me puede indicar qué abono de Cercanías me conviene para viajar entre Santander y las playas de Cantabria?",
+      "englishMeaning": "Could you tell me which commuter train pass is best for traveling between Santander and Cantabria's beaches?",
+      "tip": {
+        "en": "FEVE & RENFE stations sit side-by-side at Plaza de las Estaciones.",
+        "es": "Las estaciones de FEVE y RENFE están juntas en Plaza de las Estaciones."
+      }
+    },
+    {
+      "id": "salud",
+      "category": "daily",
+      "term": "Centro de Salud / Tarjeta Sanitaria Europea",
+      "explanation": {
+        "en": "Public health clinic visit using your EHIC (European Health Insurance Card).",
+        "es": "Atención en centro de salud público usando la Tarjeta Sanitaria Europea (TSE)."
+      },
+      "spanishPhrase": "Hola, soy estudiante europeo con Tarjeta Sanitaria Europea y necesito pedir consulta médica de atención primaria.",
+      "englishMeaning": "Hello, I'm a European student with an EHIC card and I need to request a primary care doctor appointment.",
+      "tip": {
+        "en": "Always carry your blue EHIC card + passport photo on your phone.",
+        "es": "Lleva siempre tu tarjeta TSE azul y foto del pasaporte en el móvil."
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "launch-party-uneat",
+      "isLiveLaunchParty": true,
+      "title": {
+        "en": "ErasMate Launch Party — UNEAT",
+        "es": "ErasMate Launch Party — UNEAT"
+      },
+      "category": { "en": "LIVE PILOT EVENT", "es": "EVENTO PILOTO EN VIVO" },
+      "dateLabel": { "en": "TODAY · LIVE DEMO", "es": "HOY · DEMO EN CLASE" },
+      "time": "19:30",
+      "location": "UNEAT Campus · Patio Central",
+      "neighborhood": "PCTCAN Santander",
+      "price": { "en": "FREE + Welcome Drink", "es": "GRATIS + Consumición" },
+      "spotsTotal": 120,
+      "baseAttendees": 24,
+      "description": {
+        "en": "Celebrate the Santander pilot launch! Meet Erasmus & local students from UNEAT and UC, grab ESN merch, and test ErasMate live.",
+        "es": "¡Celebra el lanzamiento del piloto en Santander! Conoce Erasmus y locales de UNEAT y UC, consigue merch de ESN y prueba ErasMate."
+      },
+      "esnCardPerk": {
+        "en": "Tap 'I'm in' — your name appears live on every classmate's phone!",
+        "es": "Pulsa 'Me apunto' — ¡tu nombre aparecerá en directo en los móviles de clase!"
+      },
+      "ticketCodePrefix": "LAUNCH"
+    },
+    {
+      "id": "esn-tandem-canadio",
+      "title": {
+        "en": "ESN Language Tandem & Tapas",
+        "es": "Tandem de Idiomas ESN y Tapas"
+      },
+      "category": { "en": "LANGUAGE EXCHANGE", "es": "INTERCAMBIO IDIOMAS" },
+      "dateLabel": { "en": "THU · 19 FEB", "es": "JUE · 19 FEB" },
+      "time": "20:00",
+      "location": "Plaza Cañadío · Café Cantabria",
+      "neighborhood": "Cañadío",
+      "price": { "en": "FREE w/ ESNcard", "es": "GRATIS con ESNcard" },
+      "spotsTotal": 60,
+      "baseAttendees": 41,
+      "description": {
+        "en": "Speed-chatting tables in Spanish, English, German, Italian & French. Perfect for local UC/UNEAT students and Erasmus newcomers.",
+        "es": "Mesas rotativas en español, inglés, alemán, italiano y francés. Ideal para locales UC/UNEAT y recién llegados Erasmus."
+      },
+      "esnCardPerk": {
+        "en": "Includes 1 free pincho with first drink",
+        "es": "Incluye 1 pincho gratis con la primera bebida"
+      },
+      "ticketCodePrefix": "TANDEM"
+    },
+    {
+      "id": "surf-sardinero",
+      "title": {
+        "en": "Beginner Surf & Sunset Session",
+        "es": "Surf Iniciación y Atardecer"
+      },
+      "category": { "en": "OUTDOOR & SPORT", "es": "DEPORTE Y PLAYA" },
+      "dateLabel": { "en": "SAT · 21 FEB", "es": "SÁB · 21 FEB" },
+      "time": "16:30",
+      "location": "Segunda Playa del Sardinero",
+      "neighborhood": "El Sardinero",
+      "price": { "en": "€12 (Board + Wetsuit)", "es": "12€ (Tabla + Neopreno)" },
+      "spotsTotal": 30,
+      "baseAttendees": 19,
+      "description": {
+        "en": "90-minute beginner-friendly surf lesson with local Cantabrian instructors followed by hot chocolate on the promenade.",
+        "es": "Clase de 90 minutos para principiantes con monitores cántabros y chocolate caliente al terminar en el paseo."
+      },
+      "esnCardPerk": {
+        "en": "20% off with ErasMate Student Pass",
+        "es": "20% dto. con Pase Estudiantil ErasMate"
+      },
+      "ticketCodePrefix": "SURF"
+    },
+    {
+      "id": "puertochico-somo",
+      "title": {
+        "en": "Puertochico Walk & Somo Boat Trip",
+        "es": "Ruta Puertochico y Barco a Somo"
+      },
+      "category": { "en": "CULTURE & BAY", "es": "CULTURA Y BAHÍA" },
+      "dateLabel": { "en": "SUN · 22 FEB", "es": "DOM · 22 FEB" },
+      "time": "11:00",
+      "location": "Embarcadero Los Reginas · Paseo Pereda",
+      "neighborhood": "Puertochico",
+      "price": { "en": "€5.50 Round-trip", "es": "5,50€ Ida y vuelta" },
+      "spotsTotal": 45,
+      "baseAttendees": 33,
+      "description": {
+        "en": "Cross Santander Bay on the iconic Pedreñera boat, walk along Somo dunes, and take the best panoramic views of Palacio de la Magdalena.",
+        "es": "Cruza la Bahía de Santander en la pedreñera, pasea por las dunas de Somo y haz las mejores fotos del Palacio de la Magdalena."
+      },
+      "esnCardPerk": {
+        "en": "Group ferry discount pre-applied",
+        "es": "Descuento de grupo ya aplicado en el ferry"
+      },
+      "ticketCodePrefix": "BAY"
+    }
+  ],
+  "places": [
+    {
+      "id": "centro-botin",
+      "name": "Centro Botín",
+      "category": "discounts",
+      "neighborhood": "Jardines de Pereda",
+      "mapX": 43,
+      "mapY": 69,
+      "shortTag": { "en": "50% Student Deal", "es": "50% Dto. Estudiante" },
+      "description": {
+        "en": "Renzo Piano's floating contemporary art center overlooking Santander Bay, with outdoor cinema and live jazz nights.",
+        "es": "Centro de arte contemporáneo de Renzo Piano sobre la bahía, con cine al aire libre y conciertos."
+      },
+      "studentTip": {
+        "en": "Free access to the rooftop terraces & walkways anytime — unbeatable golden hour spot.",
+        "es": "El acceso a las pasarelas y miradores exteriores es gratis — atardecer brutal."
+      },
+      "discount": {
+        "badge": { "en": "50% OFF EXHIBITIONS", "es": "50% DTO. EXPOSICIONES" },
+        "code": "BOTIN-ERAS50",
+        "detail": {
+          "en": "Show code + university ID at the ticket desk for half-price gallery entry.",
+          "es": "Muestra el código + carné universitario en taquilla para entrada a mitad de precio."
+        }
+      }
+    },
+    {
+      "id": "uneat",
+      "name": "UNEAT Campus",
+      "category": "culture",
+      "neighborhood": "PCTCAN · West Santander",
+      "mapX": 14,
+      "mapY": 44,
+      "shortTag": { "en": "Partner University", "es": "Universidad Partner" },
+      "description": {
+        "en": "Universidad Europea del Atlántico — Home of the ErasMate Pilot Launch, ORI office, and co-working lab.",
+        "es": "Universidad Europea del Atlántico — Sede del piloto ErasMate, oficina ORI y espacio co-working."
+      },
+      "studentTip": {
+        "en": "Take TUS Line 1 or 13 directly to PCTCAN Campus (15 min from center).",
+        "es": "Toma la línea TUS 1 o 13 directo al campus PCTCAN (15 min desde el centro)."
+      },
+      "transitLines": ["TUS L1", "TUS L13", "FEVE Valdecilla"]
+    },
+    {
+      "id": "uc",
+      "name": "Universidad de Cantabria (UC)",
+      "category": "culture",
+      "neighborhood": "Av. de los Castros",
+      "mapX": 46,
+      "mapY": 25,
+      "shortTag": { "en": "10,800+ Students", "es": "+10.800 Estudiantes" },
+      "description": {
+        "en": "Las Llamas campus uniting Engineering, Economics, Law, and the largest community of local & Erasmus buddies.",
+        "es": "Campus de Las Llamas con Ingeniería, Economía, Derecho y la mayor comunidad de estudiantes locales y Erasmus."
+      },
+      "studentTip": {
+        "en": "Interfacultativo cafeteria has €6 student lunch menus every weekday.",
+        "es": "La cafetería del Interfacultativo tiene menú universitario de 6€ de lunes a viernes."
+      },
+      "transitLines": ["TUS L5C1", "TUS L7C2", "TUS L18"]
+    },
+    {
+      "id": "canadio",
+      "name": "Plaza Cañadío · La Tasca",
+      "category": "eat",
+      "neighborhood": "Centro · Cañadío",
+      "mapX": 49,
+      "mapY": 48,
+      "shortTag": { "en": "2x1 Pintxos Partner", "es": "2x1 Pintxos Partner" },
+      "description": {
+        "en": "The beating heart of student nightlife, tortilla de patata, and Thursday ESN language exchange meetups.",
+        "es": "El corazón del ambiente universitario, tortilla de patata y encuentros ESN de los jueves."
+      },
+      "studentTip": {
+        "en": "Try the local rabas (fried squid) on Sundays between 12:30 and 14:30!",
+        "es": "¡Prueba las rabas los domingos entre las 12:30 y las 14:30 como un cántabro más!"
+      },
+      "discount": {
+        "badge": { "en": "2x1 STUDENT PINTXOS", "es": "2x1 PINTXOS ESTUDIANTE" },
+        "code": "CANADIO-2X1",
+        "detail": {
+          "en": "Valid Tue–Thu 19:00–22:00 at participating ErasMate partner bars.",
+          "es": "Válido mar–jue de 19:00 a 22:00 en bares asociados a ErasMate."
+        }
+      }
+    },
+    {
+      "id": "puertochico",
+      "name": "Puertochico Brew & Study",
+      "category": "eat",
+      "neighborhood": "Puertochico",
+      "mapX": 69,
+      "mapY": 60,
+      "shortTag": { "en": "15% Off Coffee", "es": "15% Dto. Café" },
+      "description": {
+        "en": "Cozy harbor-side specialty café with fast Wi-Fi, outlets at every table, and views of the sailboats.",
+        "es": "Cafetería de especialidad junto al puerto con Wi-Fi rápido, enchufes y vistas a los veleros."
+      },
+      "studentTip": {
+        "en": "Great spot to meet your Language Buddy before walking down to the marina.",
+        "es": "Sitio perfecto para quedar con tu Language Buddy antes de pasear por el puerto."
+      },
+      "discount": {
+        "badge": { "en": "15% OFF COFFEE & TOAST", "es": "15% DTO. CAFÉ Y TOSTADA" },
+        "code": "CHICO-BREW15",
+        "detail": {
+          "en": "Show active ErasMate timer at counter before ordering.",
+          "es": "Muestra el temporizador activo de ErasMate en barra al pedir."
+        }
+      }
+    },
+    {
+      "id": "sardinero",
+      "name": "El Sardinero & Surf Club",
+      "category": "discounts",
+      "neighborhood": "Playa del Sardinero",
+      "mapX": 78,
+      "mapY": 24,
+      "shortTag": { "en": "20% Off Surf Rental", "es": "20% Dto. Alquiler Surf" },
+      "description": {
+        "en": "Santander's iconic golden beach stretch — daily surf rentals, beach volleyball nets, and sunny promenades.",
+        "es": "La playa más icónica de Santander — alquiler diario de tablas, redes de voley y paseo marítimo."
+      },
+      "studentTip": {
+        "en": "Even in winter, water is surfable with a 4/3mm wetsuit included in the club deal.",
+        "es": "Incluso en invierno se surfea genial con neopreno 4/3mm incluido en el descuento."
+      },
+      "discount": {
+        "badge": { "en": "20% OFF BOARD + SUIT", "es": "20% DTO. TABLA + NEOPRENO" },
+        "code": "SARDINERO-20",
+        "detail": {
+          "en": "2-hour softboard & wetsuit rental for €12 instead of €15.",
+          "es": "Alquiler de 2h de tabla y neopreno por 12€ en lugar de 15€."
+        }
+      }
+    },
+    {
+      "id": "magdalena",
+      "name": "Palacio de la Magdalena",
+      "category": "culture",
+      "neighborhood": "Península de la Magdalena",
+      "mapX": 88,
+      "mapY": 49,
+      "shortTag": { "en": "Must-See Landmark", "es": "Imprescindible" },
+      "description": {
+        "en": "Royal palace surrounded by cliffs, pine trees, and beaches — zero entry fee to walk the whole peninsula park.",
+        "es": "Palacio real rodeado de acantilados, pinos y playas — entrada gratuita a todo el parque de la península."
+      },
+      "studentTip": {
+        "en": "Walk from Puertochico along Avenida Reina Victoria for the best coastal route in town.",
+        "es": "Ve andando desde Puertochico por la Av. Reina Victoria: el paseo más bonito de la ciudad."
+      }
+    },
+    {
+      "id": "estaciones",
+      "name": "Hub TUS / FEVE / RENFE",
+      "category": "transport",
+      "neighborhood": "Plaza de las Estaciones",
+      "mapX": 30,
+      "mapY": 72,
+      "shortTag": { "en": "Mobility Hub", "es": "Nodo Transporte" },
+      "description": {
+        "en": "Central rail & bus interchange connecting UNEAT, UC, El Sardinero, Bilbao buses, and Cantabria coastal trains.",
+        "es": "Intercambiador central que conecta UNEAT, UC, El Sardinero, buses a Bilbao y trenes de la costa cántabra."
+      },
+      "studentTip": {
+        "en": "Get your TUS student card here (~€0.33/ride with youth subsidy) + free RENFE recurring commuter pass.",
+        "es": "Saca aquí la tarjeta TUS estudiante (~0,33€/viaje con bonificación) y el abono recurrente de RENFE/FEVE."
+      },
+      "transitLines": ["TUS L1 (PCTCAN-Sardinero)", "TUS L2 (Corbán-Centro)", "RENFE C1", "FEVE C2/C3"]
+    }
+  ],
+  "seedLaunchAttendees": [
+    { "clientId": "seed-1", "name": "Elena", "university": "UNEAT", "roleType": "erasmus", "createdAt": "2026-12-13T00:10:00Z" },
+    { "clientId": "seed-2", "name": "Mateo", "university": "UC", "roleType": "local", "createdAt": "2026-12-13T00:15:00Z" },
+    { "clientId": "seed-3", "name": "Chiara", "university": "UC", "roleType": "erasmus", "createdAt": "2026-12-13T00:22:00Z" },
+    { "clientId": "seed-4", "name": "Lukas", "university": "UNEAT", "roleType": "erasmus", "createdAt": "2026-12-13T00:30:00Z" },
+    { "clientId": "seed-5", "name": "Camille", "university": "UNEAT", "roleType": "erasmus", "createdAt": "2026-12-13T00:35:00Z" },
+    { "clientId": "seed-6", "name": "Sofía", "university": "UNEAT", "roleType": "local", "createdAt": "2026-12-13T00:42:00Z" }
+  ],
+  "seedBetaFeedback": [
+    {
+      "clientId": "fb-seed-1",
+      "userName": "Chiara",
+      "university": "UC",
+      "rating": 5,
+      "favoriteFeature": "translator",
+      "comment": "Admin Mode for Empadronamiento & TUS card would have saved me hours!",
+      "createdAt": "2026-12-13T00:20:00Z"
+    },
+    {
+      "clientId": "fb-seed-2",
+      "userName": "Marco",
+      "university": "UC",
+      "rating": 5,
+      "favoriteFeature": "events",
+      "comment": "Love seeing which ESN events local UC students can join too.",
+      "createdAt": "2026-12-13T00:25:00Z"
+    },
+    {
+      "clientId": "fb-seed-3",
+      "userName": "Lukas",
+      "university": "UNEAT",
+      "rating": 4,
+      "favoriteFeature": "match",
+      "comment": "Super clean design, feels like a real Santander travel passport.",
+      "createdAt": "2026-12-13T00:31:00Z"
+    }
+  ]
+}

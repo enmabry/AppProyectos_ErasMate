@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #FAF7F0;
+  --color-paper-bright: #FDFBF7;
+  --color-paper-dark: #F1EBDD;
+  --color-cobalt: #0038A8;
+  --color-cobalt-bright: #1656D6;
+  --color-navy: #002366;
+  --color-sky-brand: #93B7DF;
+  --color-sky-soft: #DCE8F6;
+  --color-poster-red: #D32F2F;
+  --color-ink: #0A1F44;
+  --color-ink-muted: #4A5B78;
+
+  --font-mono-editorial: "Courier Prime", "Courier New", Courier, monospace;
+  --font-sans-clean: "DM Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    height: 100dvh;
+    margin: 0;
+    padding: 0;
+    overscroll-behavior-y: none;
+    font-family: var(--font-sans-clean);
+    color: var(--color-ink);
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-mono-editorial);
+}
+
+.font-clean {
+  font-family: var(--font-sans-clean);
+}
+
+/* Editorial paper subtle grid / grain texture */
+.paper-surface {
+  background-color: #FAF7F0;
+  background-image:
+    radial-gradient(rgba(0, 56, 168, 0.045) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.editorial-card {
+  background-color: #FDFBF7;
+  border: 1.5px solid #0038A8;
+  box-shadow: 3px 3px 0px #0038A8;
+}
+
+.editorial-card-soft {
+  background-color: #FDFBF7;
+  border: 1.5px solid rgba(0, 56, 168, 0.25);
+  box-shadow: 2px 2px 0px rgba(0, 56, 168, 0.14);
+}
+
+.editorial-btn-primary {
+  background-color: #0038A8;
+  color: #FDFBF7;
+  border: 1.5px solid #002366;
+  box-shadow: 2px 2px 0px #002366;
+  transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.15s ease;
+}
+
+.editorial-btn-primary:active {
+  transform: translate(1.5px, 1.5px);
+  box-shadow: 0.5px 0.5px 0px #002366;
+}
+
+.editorial-btn-secondary {
+  background-color: #FDFBF7;
+  color: #0038A8;
+  border: 1.5px solid #0038A8;
+  box-shadow: 2px 2px 0px #0038A8;
+  transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.15s ease;
+}
+
+.editorial-btn-secondary:active {
+  transform: translate(1.5px, 1.5px);
+  box-shadow: 0.5px 0.5px 0px #0038A8;
+}
+
+/* Hide scrollbars nicely in horizontal chip bars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Ticket perforation notches */
+.ticket-divider {
+  border-top: 1.5px dashed rgba(0, 56, 168, 0.35);
+}
+
+@keyframes slow-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-asterisk {
+  animation: slow-spin 18s linear infinite;
+}
+
+@keyframes pop-in {
+  0% {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-pop-in {
+  animation: pop-in 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.85;
+  }
+  70% {
+    transform: scale(1.75);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.75);
+    opacity: 0;
+  }
+}
+
+.live-pulse-ring {
+  animation: pulse-ring 1.8s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+}
