@@ -87,7 +87,7 @@ export function ChatView({
           <div>
             <div className="flex items-center gap-1.5 font-editorial text-[10px] font-bold uppercase tracking-widest text-[#93B7DF]">
               <BookOpenCheck className="w-3.5 h-3.5" />
-              SANTANDER CONTEXTUAL AI
+              {lang === 'es' ? 'GUÍA RÁPIDA DE IDIOMA' : 'QUICK PHRASEBOOK'}
             </div>
             <h3 className="font-editorial font-bold text-base leading-tight mt-0.5">
               {strings.chat.tramitesTitle}
@@ -171,7 +171,7 @@ export function ChatView({
                   ) : (
                     <>
                       <Copy className="w-3 h-3" />
-                      {activeThread ? strings.chat.insertPhrase : 'Copy ES'}
+                      {activeThread ? strings.chat.insertPhrase : strings.chat.copyPhrase}
                     </>
                   )}
                 </button>
@@ -192,32 +192,26 @@ export function ChatView({
           eyebrow={strings.chat.eyebrow}
           title={strings.chat.title}
           subtitle={strings.chat.subtitle}
-          rightSlot={
-            <button
-              type="button"
-              onClick={() => setTramitesOpen(true)}
-              className="editorial-btn-secondary rounded-xl px-2.5 py-1.5 font-editorial text-[10.5px] font-bold flex items-center gap-1 cursor-pointer"
-            >
-              <BookOpenCheck className="w-3.5 h-3.5" />
-              {strings.chat.tramitesBtn}
-            </button>
-          }
         />
 
-        {/* Quick Callout Banner for Modo Trámites */}
+        {/* Clear, friendly Santander Survival Phrases Card */}
         <button
           type="button"
           onClick={() => setTramitesOpen(true)}
-          className="w-full text-left mb-3.5 rounded-2xl bg-[#93B7DF]/45 border-[1.5px] border-[#0038A8] p-3 flex items-center justify-between gap-3 hover:bg-[#93B7DF]/65 transition-colors cursor-pointer"
+          className="w-full text-left mb-3.5 rounded-2xl bg-[#93B7DF]/45 border-[1.5px] border-[#0038A8] p-3.5 flex items-center justify-between gap-3 hover:bg-[#93B7DF]/65 transition-colors cursor-pointer"
         >
-          <div className="min-w-0">
-            <div className="flex items-center gap-1.5 font-editorial text-[10px] font-bold text-[#0038A8] uppercase tracking-wider">
-              <Sparkles className="w-3 h-3 text-[#D32F2F]" />
-              {strings.chat.tramitesBtn}
+          <div className="flex items-start gap-2.5 min-w-0">
+            <div className="w-9 h-9 rounded-xl bg-[#0038A8] text-[#FDFBF7] flex items-center justify-center shrink-0 mt-0.5">
+              <BookOpenCheck className="w-4 h-4" />
             </div>
-            <p className="text-xs font-semibold text-[#002366] mt-0.5 leading-snug">
-              Empadronamiento · Tarjeta TUS · Secretaría UNEAT/UC
-            </p>
+            <div className="min-w-0">
+              <div className="font-editorial text-xs font-bold text-[#002366] leading-tight">
+                {strings.chat.tramitesBannerTitle}
+              </div>
+              <p className="text-[11px] text-[#0A1F44]/85 mt-0.5 leading-snug">
+                {strings.chat.tramitesBannerDesc}
+              </p>
+            </div>
           </div>
           <ChevronRight className="w-4 h-4 text-[#0038A8] shrink-0" />
         </button>

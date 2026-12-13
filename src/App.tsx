@@ -23,6 +23,7 @@ import type {
 } from './types';
 import { OnboardingScreen } from './components/OnboardingScreen';
 import { MobileShell } from './components/MobileShell';
+import { HomeView } from './components/HomeView';
 import { MatchView } from './components/MatchView';
 import { ChatView } from './components/ChatView';
 import { EventsView } from './components/EventsView';
@@ -127,7 +128,7 @@ export default function App() {
   const [showResults, setShowResults] = useState<boolean>(() => isResultsRoute());
   const [lang, setLang] = useState<Lang>(() => loadSavedLang());
   const [user, setUser] = useState<UserProfile | null>(() => loadSavedProfile());
-  const [activeTab, setActiveTab] = useState<TabId>('match');
+  const [activeTab, setActiveTab] = useState<TabId>('home');
 
   const [threads, setThreads] = useState<ChatThread[]>(() => buildInitialChats(loadSavedProfile()));
   const [activeThreadId, setActiveThreadId] = useState<string | null>(null);
@@ -202,7 +203,7 @@ export default function App() {
     setUser(profile);
     setThreads(buildInitialChats(profile));
     setActiveThreadId(null);
-    setActiveTab('match');
+    setActiveTab('home');
     try {
       localStorage.setItem(PROFILE_STORAGE_KEY, JSON.stringify(profile));
     } catch {
@@ -402,6 +403,11 @@ export default function App() {
 
   const unreadChats = threads.reduce((acc, th) => acc + th.unread, 0);
   const connectedStudentIds = threads.map((th) => th.studentId);
+  const launchEventBase = (mockData.events as EsnEvent[])[0]?.baseAttendees ?? 24;
+  const launchGoingCount = Math.max(
+    launchAttendees.length,
+    launchEventBase - 6 + launchAttendees.length,
+  );
 
   return (
     <>
@@ -417,6 +423,20 @@ export default function App() {
         onSwitchProfile={handleSwitchProfile}
         isLiveSupabase={isSupabaseConfigured}
       >
+        {activeTab === 'home' && (
+          <HomeView
+            lang={lang}
+            user={user}
+            unreadChats={unreadChats}
+            launchGoingCount={launchGoingCount}
+            hasSubmittedSurvey={hasSubmittedSurvey}
+            isLiveSupabase={isSupabaseConfigured}
+            onNavigateTab={(tab) => setActiveTab(tab)}
+            onConnectStudent={handleConnectStudent}
+            onOpenSurvey={() => setSurveyOpen(true)}
+          />
+        )}
+
         {activeTab === 'match' && (
           <MatchView
             lang={lang}

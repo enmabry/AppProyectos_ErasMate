@@ -82,10 +82,10 @@ export function MatchView({
           <button
             type="button"
             onClick={() => setEditingInterests((prev) => !prev)}
-            className="inline-flex items-center gap-1 font-editorial text-[10px] font-bold text-[#0038A8] hover:underline cursor-pointer"
+            className="shrink-0 inline-flex items-center gap-1 font-editorial text-[10px] font-bold px-2 py-0.5 rounded-full bg-[#DCE8F6] text-[#0038A8] hover:bg-[#93B7DF]/60 cursor-pointer"
           >
             <SlidersHorizontal className="w-3 h-3" />
-            {strings.match.editInterests}
+            {editingInterests ? strings.match.doneEditing : strings.match.editInterests}
           </button>
         </div>
 

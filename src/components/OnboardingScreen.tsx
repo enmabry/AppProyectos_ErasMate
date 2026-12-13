@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ArrowRight, BarChart3, ChevronLeft, Sparkles, UserPlus } from 'lucide-react';
+import { ArrowRight, ChevronLeft, QrCode, Sparkles, UserPlus } from 'lucide-react';
 import mockData from '../data/mockData.json';
 import { t } from '../data/i18n';
 import type { InterestOption, Lang, RoleType, UniversityCode, UserProfile } from '../types';
@@ -204,7 +204,7 @@ export function OnboardingScreen({
                   onClick={onOpenResults}
                   className="inline-flex items-center gap-1.5 font-editorial text-[11px] font-bold text-[#0038A8] hover:underline cursor-pointer"
                 >
-                  <BarChart3 className="w-3.5 h-3.5" />
+                  <QrCode className="w-3.5 h-3.5" />
                   {strings.onboarding.presenterLink}
                 </button>
               </div>

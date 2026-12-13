@@ -2,6 +2,7 @@ import React from 'react';
 import {
   CalendarHeart,
   CheckCircle2,
+  Home,
   MapPin,
   MessageSquareText,
   Sparkles,
@@ -47,6 +48,7 @@ export function MobileShell({
     badge?: number;
     liveDot?: boolean;
   }> = [
+    { id: 'home', label: strings.tabs.home, icon: Home },
     { id: 'match', label: strings.tabs.match, icon: Users },
     { id: 'chat', label: strings.tabs.chat, icon: MessageSquareText, badge: unreadChats },
     { id: 'events', label: strings.tabs.events, icon: CalendarHeart, liveDot: true },
@@ -59,9 +61,13 @@ export function MobileShell({
         {/* Compact Editorial Top Bar */}
         <header className="shrink-0 bg-[#FAF7F0]/95 backdrop-blur-sm border-b-[1.5px] border-[#0038A8]/25 px-3.5 pt-2.5 pb-2 z-20">
           <div className="flex items-center justify-between gap-2">
-            {/* Brand + Live status */}
-            <div className="flex items-center gap-1.5 min-w-0">
-              <ErasMateAsterisk className="w-5 h-5 text-[#0038A8] shrink-0" />
+            {/* Brand + Live status (tap returns to Home) */}
+            <button
+              type="button"
+              onClick={() => onChangeTab('home')}
+              className="flex items-center gap-1.5 min-w-0 text-left cursor-pointer group"
+            >
+              <ErasMateAsterisk className="w-5 h-5 text-[#0038A8] shrink-0 group-hover:rotate-45 transition-transform" />
               <div className="leading-none">
                 <span className="font-editorial font-bold text-[15px] tracking-[0.08em] text-[#0038A8] block">
                   ERASMATE
@@ -75,7 +81,7 @@ export function MobileShell({
                   {isLiveSupabase ? strings.liveConnected : strings.localDemoMode} · SDR
                 </span>
               </div>
-            </div>
+            </button>
 
             {/* Right controls: Lang + User Profile Switcher */}
             <div className="flex items-center gap-1.5 shrink-0">
@@ -99,33 +105,35 @@ export function MobileShell({
             </div>
           </div>
 
-          {/* Slim Beta Feedback Banner Bar */}
-          <div className="mt-2 flex items-center justify-between gap-2 bg-[#DCE8F6]/75 border border-[#0038A8]/30 rounded-xl px-2.5 py-1">
-            <span className="font-editorial text-[10px] font-bold text-[#002366] truncate">
-              {user.university} · {user.role === 'erasmus' ? 'Erasmus' : 'Local'} {user.flag}
-            </span>
-            <button
-              type="button"
-              onClick={onOpenSurvey}
-              className={`inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 font-editorial text-[10px] font-bold transition-all cursor-pointer shrink-0 ${
-                hasSubmittedSurvey
-                  ? 'bg-emerald-700 text-[#FDFBF7]'
-                  : 'bg-[#D32F2F] text-[#FDFBF7] hover:bg-[#B71C1C]'
-              }`}
-            >
-              {hasSubmittedSurvey ? (
-                <>
-                  <CheckCircle2 className="w-3 h-3" />
-                  {strings.evaluatedDone}
-                </>
-              ) : (
-                <>
-                  <Sparkles className="w-3 h-3" />
-                  {strings.evaluatePilot}
-                </>
-              )}
-            </button>
-          </div>
+          {/* Slim Beta Feedback Banner Bar (only shown when live Supabase DB is active) */}
+          {isLiveSupabase && (
+            <div className="mt-2 flex items-center justify-between gap-2 bg-[#DCE8F6]/75 border border-[#0038A8]/30 rounded-xl px-2.5 py-1">
+              <span className="font-editorial text-[10px] font-bold text-[#002366] truncate">
+                {user.university} · {user.role === 'erasmus' ? 'Erasmus' : 'Local'} {user.flag}
+              </span>
+              <button
+                type="button"
+                onClick={onOpenSurvey}
+                className={`inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 font-editorial text-[10px] font-bold transition-all cursor-pointer shrink-0 ${
+                  hasSubmittedSurvey
+                    ? 'bg-emerald-700 text-[#FDFBF7]'
+                    : 'bg-[#D32F2F] text-[#FDFBF7] hover:bg-[#B71C1C]'
+                }`}
+              >
+                {hasSubmittedSurvey ? (
+                  <>
+                    <CheckCircle2 className="w-3 h-3" />
+                    {strings.evaluatedDone}
+                  </>
+                ) : (
+                  <>
+                    <Sparkles className="w-3 h-3" />
+                    {strings.evaluatePilot}
+                  </>
+                )}
+              </button>
+            </div>
+          )}
         </header>
 
         {/* Scrollable Active Tab Content */}
@@ -134,9 +142,9 @@ export function MobileShell({
         {/* Native-Style Fixed Bottom Tab Bar */}
         <nav
           aria-label="Primary navigation"
-          className="shrink-0 bg-[#FDFBF7] border-t-[2px] border-[#0038A8] px-2 pt-1.5 pb-[max(0.55rem,env(safe-area-inset-bottom))] z-20"
+          className="shrink-0 bg-[#FDFBF7] border-t-[2px] border-[#0038A8] px-1.5 pt-1.5 pb-[max(0.55rem,env(safe-area-inset-bottom))] z-20"
         >
-          <div className="grid grid-cols-4 gap-1">
+          <div className="grid grid-cols-5 gap-1">
             {navItems.map((item) => {
               const Icon = item.icon;
               const isActive = activeTab === item.id;
@@ -152,9 +160,9 @@ export function MobileShell({
                   }`}
                 >
                   <div className="relative">
-                    <Icon className="w-[19px] h-[19px]" />
+                    <Icon className="w-[18px] h-[18px]" />
                     {item.badge && item.badge > 0 ? (
-                      <span className="absolute -top-1.5 -right-2.5 min-w-[16px] h-4 px-1 rounded-full bg-[#D32F2F] text-[#FDFBF7] font-editorial text-[9px] font-bold flex items-center justify-center border border-[#FDFBF7]">
+                      <span className="absolute -top-1.5 -right-2.5 min-w-[15px] h-[15px] px-1 rounded-full bg-[#D32F2F] text-[#FDFBF7] font-editorial text-[9px] font-bold flex items-center justify-center border border-[#FDFBF7]">
                         {item.badge}
                       </span>
                     ) : null}
@@ -165,7 +173,7 @@ export function MobileShell({
                       </span>
                     )}
                   </div>
-                  <span className="font-editorial text-[10px] font-bold tracking-wider uppercase leading-none">
+                  <span className="font-editorial text-[9.5px] font-bold tracking-wide uppercase leading-none">
                     {item.label}
                   </span>
                 </button>

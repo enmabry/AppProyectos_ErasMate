@@ -1,6 +1,6 @@
 export type Lang = 'en' | 'es';
 
-export type TabId = 'match' | 'chat' | 'events' | 'explore';
+export type TabId = 'home' | 'match' | 'chat' | 'events' | 'explore';
 
 export type RoleType = 'erasmus' | 'local';
 

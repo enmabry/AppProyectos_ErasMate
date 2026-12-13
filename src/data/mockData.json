@@ -314,11 +314,11 @@
           "id": "l2",
           "sender": "me",
           "timestamp": "Yesterday",
-          "original": "Open Admin Mode right here in chat — it has the exact Spanish phrase to show at the desk!",
+          "original": "Tap Phrases right here in chat — it has the exact Spanish phrase to show at the desk!",
           "langCode": "EN",
           "translations": {
-            "en": "Open Admin Mode right here in chat — it has the exact Spanish phrase to show at the desk!",
-            "es": "Abre el Modo Trámites aquí mismo en el chat — ¡tiene la frase exacta en español para ventanilla!"
+            "en": "Tap Phrases right here in chat — it has the exact Spanish phrase to show at the desk!",
+            "es": "Pulsa Frases útiles aquí mismo en el chat — ¡tiene la frase exacta en español para ventanilla!"
           }
         }
       ]
@@ -422,8 +422,8 @@
         "es": "¡Celebra el lanzamiento del piloto en Santander! Conoce Erasmus y locales de UNEAT y UC, consigue merch de ESN y prueba ErasMate."
       },
       "esnCardPerk": {
-        "en": "Tap 'I'm in' — your name appears live on every classmate's phone!",
-        "es": "Pulsa 'Me apunto' — ¡tu nombre aparecerá en directo en los móviles de clase!"
+        "en": "Tap 'I'm in!' to confirm your spot and unlock your digital QR pass!",
+        "es": "Pulsa '¡Me apunto!' para confirmar tu plaza y desbloquear tu pase QR digital."
       },
       "ticketCodePrefix": "LAUNCH"
     },
